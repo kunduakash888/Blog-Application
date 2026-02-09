@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333347391983",
+    "project_id": "blogapplication-90565",
+    "storage_bucket": "blogapplication-90565.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333347391983:android:9afe10a7c8e45fddefce1a",
+        "android_client_info": {
+          "package_name": "com.example.blogapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_zv0-qxcuYQr-rMwRh6TK7MQwepcS5ZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
